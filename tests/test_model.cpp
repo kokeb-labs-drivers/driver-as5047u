@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file test_model.cpp
  * @brief The chip model's register map against the driver's, at compile time (handbook KB-TST-030).

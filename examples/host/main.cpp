@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file main.cpp
  * @brief The AS5047U driver on your PC: initialise a simulated chip and read the angle as

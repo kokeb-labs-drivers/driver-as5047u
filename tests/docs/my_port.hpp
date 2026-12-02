@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file my_port.hpp
  * @brief The SPI port shown on the Quickstart and Porting pages, compiled by the host build.

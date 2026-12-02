@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-as5047u authors
+
 """The AS5047U SPI frames: 16, 24 and 32 bits, MOSI and MISO, bit by bit.
 
 Reads: Each frame is drawn in the order it is clocked, most significant bit first, and the numbers above a row are

@@ -6,6 +6,11 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Added
+
+- Declares its hardware level in `driver.yml` (`hardware.level: H0`, host model only) and in the README badge; nothing
+  in this driver is verified on a chip.
+
 ### Changed
 
 - The repository moved to kokeb-labs-drivers; URLs follow.
@@ -14,6 +19,13 @@ version bump (a minor bump before 1.0).
   and the pin and parts tables, every fact with its datasheet section and page. TEST, which Figure 4 gives no pin
   type, is marked as not confirmed. The hand-written pin table is gone.
 - The `hardware-lessons-review` skill and `tools/preflight.sh` follow the template.
+- Takes driver-template #45: `tools/preflight.sh --container` also runs the ESP32 example builds and the MISRA scan, and
+  the host tests accept the GCC 10 floor.
+- Builds and passes its tests with the declared compiler floor, GCC 10 and Clang 13 (`language.compilers`), as the
+  weekly floor job checks.
+- The `_u8`, `_u16` and `_u32` literal operators are `constexpr` instead of `consteval` on Clang 13 (Clang 13 leaves a
+  consteval call in a template member unevaluated and then fails to link); a literal that does not fit is still a
+  compile error where it is a constant expression, and traps where it is not. Other compilers are unchanged.
 
 ## [0.1.0] - 2026-11-09
 

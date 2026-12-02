@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file mock_as5047u.hpp
  * @brief A frame-level model of the AS5047U for the host tests, plus the mock ports in

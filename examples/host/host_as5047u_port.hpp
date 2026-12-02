@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file host_as5047u_port.hpp
  * @brief The host port: the driver's bus hooks over a simulated AS5047U, so the example runs on any

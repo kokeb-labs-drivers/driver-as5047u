@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file port_without_delay.cpp
  * @brief Must NOT compile: start-up polls DIA once per millisecond and the OTP burn is polled the

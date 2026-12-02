@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file test_reset.cpp
  * @brief A reset of the chip in the middle of a session (power-on reset, brown-out), and ERRFL

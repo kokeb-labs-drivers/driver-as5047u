@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file not_a_port.cpp
  * @brief Must NOT compile: the driver is constrained by the port concept.
