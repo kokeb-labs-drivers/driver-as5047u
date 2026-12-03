@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file fuzz_as5047u.cpp
  * @brief Fuzz target: the driver under a chip whose replies the fuzzer controls.

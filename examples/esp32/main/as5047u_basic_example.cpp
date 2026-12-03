@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file as5047u_basic_example.cpp
  * @brief Initialise the AS5047U from the menuconfig values and log angle, speed and AGC twice a

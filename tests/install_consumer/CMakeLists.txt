@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-as5047u authors
 # A project outside the source tree that uses only the installed package:
 # find_package(as5047u) and as5047u::as5047u. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)

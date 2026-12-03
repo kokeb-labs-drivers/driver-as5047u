@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file test_startup.cpp
  * @brief Start-up readiness and the line patterns of KB-CPP-116 on every path.

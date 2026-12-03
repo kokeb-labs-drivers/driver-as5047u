@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-as5047u authors
+
 """Why a read is two frames, and what a write sends: the frames of one register access, in time order.
 
 Reads: Time runs left to right, one column per SPI frame; the top row is what the driver sends on MOSI and the

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-as5047u authors
+
 """Shared helpers for the AS5047U figures: read constants and function bodies from inc/ and src/.
 
 Every helper raises when the code no longer looks the way a figure expects, so a figure fails to build instead of

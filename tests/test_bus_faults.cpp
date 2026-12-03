@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file test_bus_faults.cpp
  * @brief Every public operation reports a failed bus transfer as Error::Bus, whichever transfer

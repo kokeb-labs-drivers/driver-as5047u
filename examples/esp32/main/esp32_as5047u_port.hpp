@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-as5047u authors
 /**
  * @file esp32_as5047u_port.hpp
  * @brief ESP-IDF port for the AS5047U driver: spi_master (mode 1) for the bus, esp_rom

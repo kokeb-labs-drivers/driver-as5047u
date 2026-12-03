@@ -85,7 +85,21 @@ template <Enumeration E>
 
 /// Not `constexpr`: a literal operator below calls it only for a value that does not fit, so the
 /// constant evaluation of that literal fails and the program does not compile.
+#if defined(__clang__) && (__clang_major__ < 14)
+// Clang 13, the declared compiler floor, does not evaluate a call of a consteval function that is
+// an argument in a template member, and then fails to link. On that compiler the literal operators
+// are constexpr: a value that does not fit is still a compile error wherever the literal is a
+// constant expression, and traps where it is not.
+inline void LiteralOutOfRange() noexcept {
+  __builtin_trap();
+}
+/// The keyword of the literal operators below: `constexpr` here.
+#define AS5047U_LITERAL_EVAL constexpr
+#else
 inline void LiteralOutOfRange() noexcept {}
+/// The keyword of the literal operators below: `consteval` here.
+#define AS5047U_LITERAL_EVAL consteval
+#endif
 
 /**
  * @brief A `uint8_t` integer literal (`0_u8`): an argument of exactly the parameter's type, with no
@@ -93,7 +107,7 @@ inline void LiteralOutOfRange() noexcept {}
  * @param value The literal; a value above 0xFF does not compile.
  * @return The value as `uint8_t`.
  */
-consteval uint8_t operator""_u8(unsigned long long value) noexcept {
+AS5047U_LITERAL_EVAL uint8_t operator""_u8(unsigned long long value) noexcept {
   if (value > 0xFFU) {
     LiteralOutOfRange();
   }
@@ -105,7 +119,7 @@ consteval uint8_t operator""_u8(unsigned long long value) noexcept {
  * @param value The literal; a value above 0xFFFF does not compile.
  * @return The value as `uint16_t`.
  */
-consteval uint16_t operator""_u16(unsigned long long value) noexcept {
+AS5047U_LITERAL_EVAL uint16_t operator""_u16(unsigned long long value) noexcept {
   if (value > 0xFFFFU) {
     LiteralOutOfRange();
   }
@@ -118,12 +132,13 @@ consteval uint16_t operator""_u16(unsigned long long value) noexcept {
  * @param value The literal; a value above 0xFFFF'FFFF does not compile.
  * @return The value as `uint32_t`.
  */
-consteval uint32_t operator""_u32(unsigned long long value) noexcept {
+AS5047U_LITERAL_EVAL uint32_t operator""_u32(unsigned long long value) noexcept {
   if (value > 0xFFFF'FFFFU) {
     LiteralOutOfRange();
   }
   return static_cast<uint32_t>(value);
 }
+#undef AS5047U_LITERAL_EVAL
 
 } // namespace as5047u::detail
 
