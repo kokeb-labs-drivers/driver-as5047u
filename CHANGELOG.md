@@ -13,6 +13,8 @@ version bump (a minor bump before 1.0).
 
 ### Changed
 
+- **plan-driver skill: the driver stands on its own.** The plan no longer surveys kb-core or proposes
+  concepts to it; section 5 lists what the driver asks of its own port and board instead.
 - The repository moved to kokeb-labs-drivers; URLs follow.
 - The Hardware page draws the chip from the new `docs/hardware.yml`: the TSSOP-14 pinout with each pin's port hook,
   the block diagram of Figure 2, the minimum circuit of Figure 61 (5 V) and the 3.3 V supply option of Figure 11,
