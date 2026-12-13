@@ -3,7 +3,7 @@
  * @file as5047u_spi_interface.hpp
  * @brief The SPI port of the AS5047U driver: the CRTP base, the `SpiPort` concept and the frame
  * layer.
- * @copyright Copyright (c) 2026 The driver-as5047u authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from

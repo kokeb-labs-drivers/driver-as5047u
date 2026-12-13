@@ -12,7 +12,7 @@ description: "C++20 driver for the AS5047U 14-bit magnetic rotary position senso
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-as5047u"
-author: "The driver-as5047u authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: null
 platforms: [host, esp32]

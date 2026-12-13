@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-as5047u authors
+# Copyright (c) 2026 Kokeb Labs
 
 """The AS5047U SPI frames: 16, 24 and 32 bits, MOSI and MISO, bit by bit.
 

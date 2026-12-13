@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-as5047u authors
+# Copyright (c) 2026 Kokeb Labs
 
 """``<!-- generated: quickstart-code -->``: the Quickstart example, copied from the compiled snippet file.
 

@@ -15,7 +15,7 @@ site_name: AS5047U Driver
 site_description: >-
   C++20 driver for the AS5047U 14-bit magnetic rotary position sensor.
 repo_url: https://github.com/kokeb-labs-drivers/driver-as5047u
-copyright: Copyright (c) 2026 The driver-as5047u authors
+copyright: Copyright (c) 2026 Kokeb Labs
 docs_dir: ../docs
 # Repository knowledge pages, managed by the template: read in the repository, linked from the skills, not in the site.
 not_in_nav: |

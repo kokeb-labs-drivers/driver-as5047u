@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-as5047u authors
+# Copyright (c) 2026 Kokeb Labs
 
 """Shared helpers for the AS5047U figures: read constants and function bodies from inc/ and src/.
 

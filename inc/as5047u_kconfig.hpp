@@ -1,7 +1,7 @@
 /**
  * @file as5047u_kconfig.hpp
  * @brief Optional ESP-IDF layer: a `Config` built from the `CONFIG_AS5047U_*` Kconfig options.
- * @copyright Copyright (c) 2026 The driver-as5047u authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Include this header only where you want menuconfig to choose the defaults; the driver never

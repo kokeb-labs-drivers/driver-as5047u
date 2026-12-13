@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-as5047u authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_as5047u.cpp
  * @brief Behaviour of the AS5047U driver against the frame-level chip model.

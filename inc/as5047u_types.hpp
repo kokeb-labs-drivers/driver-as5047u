@@ -1,7 +1,7 @@
 /**
  * @file as5047u_types.hpp
  * @brief Public types of the AS5047U driver: errors, `Result<T>`, configuration, decoded registers.
- * @copyright Copyright (c) 2026 The driver-as5047u authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is plain data with no platform dependency, so handlers, tests and tools can

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-as5047u authors
+# Copyright (c) 2026 Kokeb Labs
 # The CI toolchain on a workstation: Ubuntu 24.04 (the CI runner image) with the compilers and checkers the
 # reusable workflows install. Build and run it with `tools/preflight.sh --container`.
 FROM ubuntu:24.04

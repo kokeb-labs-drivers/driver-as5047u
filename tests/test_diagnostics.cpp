@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-as5047u authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_diagnostics.cpp
  * @brief The ERRFL latch (KB-CPP-119), the warning bit on measurements (KB-CPP-127), raw access
