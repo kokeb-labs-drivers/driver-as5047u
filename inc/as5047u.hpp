@@ -1,7 +1,7 @@
 /**
  * @file as5047u.hpp
  * @brief AS5047U driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-as5047u authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `as5047u::AS5047U<Port>` drives one AS5047U 14-bit magnetic rotary position sensor through a

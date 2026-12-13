@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-as5047u authors
+# Copyright (c) 2026 Kokeb Labs
 
 """Datasheet regions, generated from ``docs/datasheets.yml`` (handbook ADR-0019).
 

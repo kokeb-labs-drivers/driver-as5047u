@@ -2,7 +2,7 @@
  * @file as5047u_detail.hpp
  * @brief Compile-time helpers of the AS5047U driver: exact hook matching, the dependent-false
  * helper, enumeration checks and the fixed-width integer literals.
- * @copyright Copyright (c) 2026 The driver-as5047u authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is `constexpr` or used only in unevaluated operands, so it adds no code to the

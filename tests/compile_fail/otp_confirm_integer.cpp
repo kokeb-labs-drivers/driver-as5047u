@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-as5047u authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file otp_confirm_integer.cpp
  * @brief Must NOT compile: the irreversible OTP burn takes a typed confirmation, so an integer

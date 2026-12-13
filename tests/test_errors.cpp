@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-as5047u authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_errors.cpp
  * @brief The `Error` enum follows the standard, and its values are returned by real calls.

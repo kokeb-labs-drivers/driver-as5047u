@@ -1,7 +1,7 @@
 /**
  * @file as5047u_registers.hpp
  * @brief AS5047U register map: addresses, field masks and shifts.
- * @copyright Copyright (c) 2026 The driver-as5047u authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Addresses and fields follow the AS5047U datasheet (ams OSRAM DS000637, v1-01), section

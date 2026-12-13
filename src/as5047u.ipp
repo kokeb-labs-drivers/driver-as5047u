@@ -1,7 +1,7 @@
 /**
  * @file as5047u.ipp
  * @brief AS5047U driver implementation, included by `as5047u.hpp`.
- * @copyright Copyright (c) 2026 The driver-as5047u authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Section and figure numbers refer to the AS5047U datasheet (ams OSRAM DS000637, v1-01).
  */

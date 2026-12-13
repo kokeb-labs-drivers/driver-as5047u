@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-as5047u authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_main.cpp
  * @brief Runs every registered host test; the exit code is non-zero when one fails.

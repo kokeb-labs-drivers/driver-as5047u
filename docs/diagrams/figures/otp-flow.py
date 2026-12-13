@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-as5047u authors
+# Copyright (c) 2026 Kokeb Labs
 
 """ProgramOtp() step by step: datasheet steps 6 to 19 as the driver runs them, and where each can fail.
 
