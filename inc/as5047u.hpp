@@ -27,11 +27,14 @@ namespace detail {
 
 // Port hooks: a `Declares*` concept only tests the name, the `Has*` concept the exact signature,
 // `noexcept` and the result type; the driver rejects a hook that is declared but does not match
+// The address finds a hook with any parameters; the call finds an overloaded one, whose address
+// alone is ambiguous.
 // (KB-CPP20-007).
 
 /// The port declares something called `DelayUs`.
 template <typename Port>
-concept DeclaresDelayUs = requires(Port& port) { port.DelayUs(1U); };
+concept DeclaresDelayUs =
+    requires { &Port::DelayUs; } || requires(Port& port) { port.DelayUs(1U); };
 
 /// The port waits: `void DelayUs(uint32_t us) noexcept`. A narrower parameter would truncate long
 /// waits.
@@ -40,7 +43,8 @@ concept HasDelayUs = requires { ExactHook<Port, void(uint32_t) noexcept>::Take(&
 
 /// The port declares something called `Log`.
 template <typename Port>
-concept DeclaresLog = requires(Port& port) { port.Log(LogLevel::Info, ""); };
+concept DeclaresLog =
+    requires { &Port::Log; } || requires(Port& port) { port.Log(LogLevel::Info, ""); };
 
 /// The port takes log lines: `void Log(LogLevel, const char* message) noexcept`.
 template <typename Port>
