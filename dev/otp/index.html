@@ -22,7 +22,7 @@
         
       
       
-      <link rel="icon" href="../assets/kokeb/favicon.svg">
+      <link rel="icon" href="../assets/kokeb/favicon-2.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
@@ -77,13 +77,14 @@
 
     
   <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
+  <link rel="stylesheet" href="../assets/kokeb/brand-2.css">
 
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/inter-latin-wght-normal.woff2">
-  <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts.css">
-  <noscript><link rel="stylesheet" href="../assets/kokeb/fonts.css"></noscript>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
+  <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
@@ -95,8 +96,7 @@
   
   
   
-  <meta name="theme-color" content="#0e1726" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1b2140" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0b0b0c">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kokeb Labs">
   <meta property="og:title" content="OTP programming - AS5047U Driver">
@@ -153,9 +153,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="AS5047U Driver" class="md-header__button md-logo" aria-label="AS5047U Driver" data-md-component="logo">
       
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="kb-mark">
-    <g transform="translate(1.28 1.28) scale(0.12000)"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#F4B942"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#0E1726" stroke="#0E1726" stroke-width="24" stroke-linejoin="round"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#D9773B"/></g>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 476 476" aria-hidden="true" focusable="false" class="kb-mark"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#E8B84A"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#F0CB6E"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -383,9 +381,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="AS5047U Driver" class="md-nav__button md-logo" aria-label="AS5047U Driver" data-md-component="logo">
       
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="kb-mark">
-    <g transform="translate(1.28 1.28) scale(0.12000)"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#F4B942"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#0E1726" stroke="#0E1726" stroke-width="24" stroke-linejoin="round"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#D9773B"/></g>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 476 476" aria-hidden="true" focusable="false" class="kb-mark"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#E8B84A"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#F0CB6E"/></svg>
 
     </a>
     AS5047U Driver
@@ -1203,7 +1199,7 @@ the settings instead of overwriting them (<a href="../configuration/#otp-burned-
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>The call first refuses to run when the driver is not initialised or the confirm value is wrong, and sends nothing then. It switches every frame to a CRC-protected format and runs three phases, top to bottom and left to right: prepare (steps 6 to 11: read the settings, compute and write the ECC key, read everything back and compare), burn (steps 12 to 14: enable programming, start the burn, poll PROG every millisecond until the burn is done or the timeout passes) and verify (steps 15 to 19: clear the volatile copy, reload it from the OTP at the guard-band level and compare it with what was burned). A pill on a step names the error that step adds; any step also fails on a transfer or reply error. The call stops at the first failure and OtpReport::failed_step names the step. OtpReport::burn_started becomes true just before the step 13 frame is sent, so from there on the fuses may be blown even if the call fails. The steps, registers, timeout and errors are read from otpPrepare(), otpBurn() and otpVerify() in src/as5047u.ipp.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/85bbef2c34f0766f919d3b864ae060696dae1807/src/as5047u.ipp"><code>src/as5047u.ipp</code></a> <code>ProgramOtp</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/85bbef2c34f0766f919d3b864ae060696dae1807/src/as5047u.ipp"><code>src/as5047u.ipp</code></a> <code>otpPrepare</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/85bbef2c34f0766f919d3b864ae060696dae1807/src/as5047u.ipp"><code>src/as5047u.ipp</code></a> <code>otpBurn</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/85bbef2c34f0766f919d3b864ae060696dae1807/src/as5047u.ipp"><code>src/as5047u.ipp</code></a> <code>otpVerify</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/85bbef2c34f0766f919d3b864ae060696dae1807/inc/as5047u_types.hpp"><code>inc/as5047u_types.hpp</code></a> <code>kOtpBurnTimeoutMs</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/85bbef2c34f0766f919d3b864ae060696dae1807/inc/as5047u_registers.hpp"><code>inc/as5047u_registers.hpp</code></a> <code>PROG and ECC</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/85bbef2c34f0766f919d3b864ae060696dae1807/docs/diagrams/figures/otp-flow.py"><code>docs/diagrams/figures/otp-flow.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/src/as5047u.ipp"><code>src/as5047u.ipp</code></a> <code>ProgramOtp</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/src/as5047u.ipp"><code>src/as5047u.ipp</code></a> <code>otpPrepare</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/src/as5047u.ipp"><code>src/as5047u.ipp</code></a> <code>otpBurn</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/src/as5047u.ipp"><code>src/as5047u.ipp</code></a> <code>otpVerify</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/inc/as5047u_types.hpp"><code>inc/as5047u_types.hpp</code></a> <code>kOtpBurnTimeoutMs</code>; <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/inc/as5047u_registers.hpp"><code>inc/as5047u_registers.hpp</code></a> <code>PROG and ECC</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/docs/diagrams/figures/otp-flow.py"><code>docs/diagrams/figures/otp-flow.py</code></a>.</p>
 </details>
 <table>
 <thead>
@@ -1528,6 +1524,11 @@ with that configuration, <code>EnsureInitialized()</code>), then compare
         }
         return (text ? text + ": table" : "Table") + ", scrolls sideways";
       }
+      function more(w) {
+        var rest = w.scrollWidth - w.clientWidth, left = Math.abs(w.scrollLeft);
+        w.classList.toggle("kb-more-left", rest > 1 && left > 1);
+        w.classList.toggle("kb-more-right", rest > 1 && left < rest - 1);
+      }
       function scrollable() {
         var wraps = document.querySelectorAll(".md-typeset__scrollwrap");
         for (var i = 0; i < wraps.length; i++) {
@@ -1541,6 +1542,7 @@ with that configuration, <code>EnsureInitialized()</code>), then compare
             w.removeAttribute("role");
             w.removeAttribute("aria-label");
           }
+          more(w);
         }
       }
       var timer = 0;
@@ -1548,6 +1550,10 @@ with that configuration, <code>EnsureInitialized()</code>), then compare
       scrollable();
       window.addEventListener("resize", later);
       window.addEventListener("load", later);
+      document.addEventListener("scroll", function (e) {
+        var w = e.target;
+        if (w.classList && w.classList.contains("md-typeset__scrollwrap")) { more(w); }
+      }, {capture: true, passive: true});
       if (window.MutationObserver) {
         new MutationObserver(later).observe(document.body, {childList: true, subtree: true});
       }

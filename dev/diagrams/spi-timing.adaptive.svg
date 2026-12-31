@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1514" viewBox="0 0 640 1514" role="img" aria-labelledby="spi-timing-title spi-timing-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1514" viewBox="0 0 640 1514" role="img" aria-labelledby="spi-timing-title spi-timing-desc" font-family="'IBM Plex Sans', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
 <title id="spi-timing-title">SPI timing of one 24-bit frame</title>
 <desc id="spi-timing-desc">SPI timing of the AS5047U in mode 1: CSn low frames a 24-bit frame, the chip changes MISO after each rising CLK edge and reads MOSI on each falling edge, with the select, clock, setup and output times of the datasheet.</desc>
 <style>
-.fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-paper:#F5F7FA;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;--fk-teal-strong:#0B7A72;--fk-teal-text:#0B5F59;--fk-teal-tint:#E6F6F4;}
-@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-paper:#18202B;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;--fk-teal-strong:#2BB3A3;--fk-teal-text:#A7F3E6;--fk-teal-tint:#0F2A28;}}
-:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-paper:#18202B;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;--fk-teal-strong:#2BB3A3;--fk-teal-text:#A7F3E6;--fk-teal-tint:#0F2A28;}
-:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-paper:#F5F7FA;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;--fk-teal-strong:#0B7A72;--fk-teal-text:#0B5F59;--fk-teal-tint:#E6F6F4;}
+.fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-paper:#F7F6F2;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;--fk-teal-strong:#0F7F71;--fk-teal-text:#0B5F54;--fk-teal-tint:#E4F4F1;}
+@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-paper:#1A1A19;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;--fk-teal-strong:#35B7A6;--fk-teal-text:#A5D9D0;--fk-teal-tint:#10302B;}}
+:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-paper:#1A1A19;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;--fk-teal-strong:#35B7A6;--fk-teal-text:#A5D9D0;--fk-teal-tint:#10302B;}
+:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-paper:#F7F6F2;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;--fk-teal-strong:#0F7F71;--fk-teal-text:#0B5F54;--fk-teal-tint:#E4F4F1;}
 .fk-f-blue-strong{fill:var(--fk-blue-strong)}.fk-s-blue-strong{stroke:var(--fk-blue-strong)}
 .fk-f-blue-text{fill:var(--fk-blue-text)}.fk-s-blue-text{stroke:var(--fk-blue-text)}
 .fk-f-blue-tint{fill:var(--fk-blue-tint)}.fk-s-blue-tint{stroke:var(--fk-blue-tint)}
@@ -171,18 +171,18 @@
 <path d="M345 533.6 L350 520.6 L382.8 520.6 L387.8 533.6 L382.8 546.6 L350 546.6 Z" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="fk-f-teal-tint fk-s-teal-strong"/>
 <rect x="32" y="1374.5" width="576" height="108.6" rx="10" stroke-width="1" class="fk-f-slate-tint fk-s-slate-soft"/>
 <text x="280.8" y="175.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">24 bits, MSB first</text>
-<text x="32" y="224.1" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CSn</text>
+<text x="32" y="224.1" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CSn</text>
 <text x="152.2" y="253.9" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tL</text>
 <text x="393.8" y="271.9" font-size="14" font-weight="700" class="fk-f-ink">tH</text>
 <text x="452.1" y="288.1" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tCSn</text>
-<text x="32" y="340.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CLK</text>
+<text x="32" y="340.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CLK</text>
 <rect x="319.6" y="318.1" width="8" height="34" rx="0" class="fk-f-canvas"/>
 <path d="M316.6 351.1 L322.6 319.1" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M324.6 351.1 L330.6 319.1" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="195.1" y="370.4" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tclk</text>
 <text x="243.9" y="422.5" font-size="14" font-weight="700" class="fk-f-ink">tclkH</text>
 <text x="265.3" y="388.3" font-size="14" font-weight="700" class="fk-f-ink">tclkL</text>
-<text x="32" y="456.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">MOSI</text>
+<text x="32" y="456.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">MOSI</text>
 <text x="195.1" y="456.5" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">23</text>
 <text x="237.9" y="456.5" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">22</text>
 <text x="280.8" y="456.5" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">21</text>
@@ -191,7 +191,7 @@
 <path d="M316.6 467.4 L322.6 435.4" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <path d="M324.6 467.4 L330.6 435.4" fill="none" stroke-width="1.4" class="fk-s-ink2"/>
 <text x="201.1" y="504.7" font-size="14" font-weight="700" class="fk-f-ink">tMOSI</text>
-<text x="32" y="539" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">MISO</text>
+<text x="32" y="539" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">MISO</text>
 <text x="195.1" y="538.7" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-teal-text">23</text>
 <text x="237.9" y="538.7" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-teal-text">22</text>
 <text x="280.8" y="538.7" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-teal-text">21</text>
@@ -202,43 +202,43 @@
 <text x="201.1" y="586.9" font-size="14" font-weight="700" class="fk-f-ink">tMISO</text>
 <text x="415.2" y="586.9" font-size="14" font-weight="700" class="fk-f-ink">tOZ</text>
 <text x="32" y="616.3" font-size="17" font-weight="700" class="fk-f-ink">Timing values</text>
-<text x="32" y="652.7" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tL</text>
+<text x="32" y="652.7" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tL</text>
 <text x="608" y="652.7" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 350 ns</text>
 <text x="32" y="673" font-size="15" class="fk-f-ink2">CSn falling edge to the first CLK rising edge</text>
 <text x="32" y="693.1" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="725.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tclk</text>
+<text x="32" y="725.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tclk</text>
 <text x="608" y="725.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 100 ns</text>
 <text x="32" y="745.8" font-size="15" class="fk-f-ink2">CLK period</text>
 <text x="32" y="766" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="798.4" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tclkH</text>
+<text x="32" y="798.4" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tclkH</text>
 <text x="608" y="798.4" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 50 ns</text>
 <text x="32" y="818.7" font-size="15" class="fk-f-ink2">CLK high time</text>
 <text x="32" y="838.8" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="871.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tclkL</text>
+<text x="32" y="871.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tclkL</text>
 <text x="608" y="871.2" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 50 ns</text>
 <text x="32" y="891.5" font-size="15" class="fk-f-ink2">CLK low time</text>
 <text x="32" y="911.7" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="944.1" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tMOSI</text>
+<text x="32" y="944.1" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tMOSI</text>
 <text x="608" y="944.1" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 20 ns</text>
 <text x="32" y="964.4" font-size="15" class="fk-f-ink2">MOSI valid before the CLK edge that reads it</text>
 <text x="32" y="984.5" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="1017" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tMISO</text>
+<text x="32" y="1017" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tMISO</text>
 <text x="608" y="1017" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">max 51 ns</text>
 <text x="32" y="1037.2" font-size="15" class="fk-f-ink2">CLK edge to MISO data valid</text>
 <text x="32" y="1057.4" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="1089.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tH</text>
+<text x="32" y="1089.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tH</text>
 <text x="608" y="1089.8" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min tclk/2 ns</text>
 <text x="32" y="1110.1" font-size="15" class="fk-f-ink2">Last CLK falling edge to CSn rising edge</text>
 <text x="32" y="1130.2" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="1162.7" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tOZ</text>
+<text x="32" y="1162.7" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tOZ</text>
 <text x="608" y="1162.7" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">max 10 ns</text>
 <text x="32" y="1182.9" font-size="15" class="fk-f-ink2">CSn rising edge to MISO high impedance</text>
 <text x="32" y="1203.1" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="1235.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCSn</text>
+<text x="32" y="1235.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tCSn</text>
 <text x="608" y="1235.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 350 ns</text>
 <text x="32" y="1255.8" font-size="15" class="fk-f-ink2">CSn high time between two frames</text>
 <text x="32" y="1275.9" font-size="14" class="fk-f-muted">Datasheet SPI Timing, Figure 19, p. 17</text>
-<text x="32" y="1308.4" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">fCLK</text>
+<text x="32" y="1308.4" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">fCLK</text>
 <text x="608" y="1308.4" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">max 10 MHz</text>
 <text x="32" y="1328.6" font-size="15" class="fk-f-ink2">CLK frequency</text>
 <text x="32" y="1348.8" font-size="14" class="fk-f-muted">Datasheet SPI Interface (Slave), p. 16</text>
