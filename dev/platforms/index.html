@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -1030,15 +1030,15 @@ optional pieces around it, and only <code>examples/&lt;platform&gt;/</code> hold
 <tbody>
 <tr>
 <td>Host (Linux, macOS, Windows)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/examples/host/host_as5047u_port.hpp"><code>examples/host/host_as5047u_port.hpp</code></a> (simulated chip)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/examples/host/README.md"><code>examples/host/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/9c0428862d2b601484a253a26b1997160dcc72f5/examples/host/host_as5047u_port.hpp"><code>examples/host/host_as5047u_port.hpp</code></a> (simulated chip)</td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/9c0428862d2b601484a253a26b1997160dcc72f5/examples/host/README.md"><code>examples/host/</code></a></td>
 <td>Plain CMake</td>
 <td>yes, run as a test</td>
 </tr>
 <tr>
 <td>ESP32 (ESP-IDF)</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/examples/esp32/main/esp32_as5047u_port.hpp"><code>examples/esp32/main/esp32_as5047u_port.hpp</code></a></td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/examples/esp32/README.md"><code>examples/esp32/</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/9c0428862d2b601484a253a26b1997160dcc72f5/examples/esp32/main/esp32_as5047u_port.hpp"><code>examples/esp32/main/esp32_as5047u_port.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/9c0428862d2b601484a253a26b1997160dcc72f5/examples/esp32/README.md"><code>examples/esp32/</code></a></td>
 <td>Root <code>CMakeLists.txt</code> under <code>ESP_PLATFORM</code> (component)</td>
 <td>yes</td>
 </tr>
@@ -1057,7 +1057,7 @@ repository as a component (a repository scaffolded without the ESP32 platform ad
 template when it needs it). Zephyr modules, Arduino library manifests and PlatformIO manifests are added only when a
 product needs them, and an example is added only together with a CI job that builds it.</p>
 <h2 id="add-a-platform">Add a platform<a class="headerlink" href="#add-a-platform" title="Permanent link">&para;</a></h2>
-<p>The <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/f523788b6880437f847c107723d3ab352d930749/.claude/skills/add-port/SKILL.md"><code>add-port</code> skill</a> has
+<p>The <a href="https://github.com/kokeb-labs-drivers/driver-as5047u/blob/9c0428862d2b601484a253a26b1997160dcc72f5/.claude/skills/add-port/SKILL.md"><code>add-port</code> skill</a> has
 the details per MCU. In short:</p>
 <ol>
 <li>Create <code>examples/&lt;platform&gt;/</code> with the port (<code>&lt;platform&gt;_as5047u_port.hpp</code>), a small example program and a
